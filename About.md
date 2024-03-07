@@ -1,4 +1,4 @@
-Welcome to my study of the **Hospitalar data from the Brazilian National Agency of Supplementary Health (ANS)**.
+This is a brief presentation and contextualization of the project in this repository.
 
 ## The ANS
 
